@@ -1,14 +1,14 @@
-##### Hi there, I'm Judy! 👋✨
+### Hi there, I'm Judy! 👋✨
 
-I'm a first-year Information Technology (IT) student passionate about programming, problem-solving, and building things from scratch.
+I'm a first-year Information Technology (IT) student passionate about software development, problem-solving, and exploring new technologies.
 
-- 🌱 Currently learning: C++ Programming & Algorithms
-- 💻 Tools I use: Code::Blocks, Git & GitHub
-- 🎯 Goal: Mastering programming fundamentals one line of code at a time.
+- 🌱 Currently learning: C++, Web Development (HTML), and Algorithms
+- 💻 Tools & IDEs: VS Code, Code::Blocks, Git & GitHub
+- 🎯 Goal: Building strong programming fundamentals and turning ideas into real projects.
 - 💭 *"Still waters run deep."*
 
 ---
-📊 My Coding Journey: Check out my CPP-Basics repository below to see my latest exercises and projects! 🚀 Hi there 👋
+📊 My Coding Journey: Explore my repositories below to see my progress across different languages! 🚀
 
 <!--
 **judyshaaban28-glitch/judyshaaban28-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
