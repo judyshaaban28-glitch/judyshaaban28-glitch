@@ -1,4 +1,14 @@
-## Hi there 👋
+##### Hi there, I'm Judy! 👋✨
+
+I'm a first-year Information Technology (IT) student passionate about programming, problem-solving, and building things from scratch.
+
+- 🌱 Currently learning: C++ Programming & Algorithms
+- 💻 Tools I use: Code::Blocks, Git & GitHub
+- 🎯 Goal: Mastering programming fundamentals one line of code at a time.
+- 💭 *"Still waters run deep."*
+
+---
+📊 My Coding Journey: Check out my CPP-Basics repository below to see my latest exercises and projects! 🚀 Hi there 👋
 
 <!--
 **judyshaaban28-glitch/judyshaaban28-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
